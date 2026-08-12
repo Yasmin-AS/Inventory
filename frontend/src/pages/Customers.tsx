@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { apiFetchCreditSales, apiUpdateSalePayment } from '@/api';
 import { Sale, Customer } from '@/types/types';
 import { Button } from '@/components/ui/button';

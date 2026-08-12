@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { apiFetchBrands, apiFetchPendingCreditSum } from '@/api';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Boxes, AlertTriangle, TrendingUp, DollarSign } from 'lucide-react';
